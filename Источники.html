@@ -1,0 +1,87 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mzlff — Источники</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --bg: #08080a; --card: #101014; --ink: #c9c6bc; --dim: #5f5d57; --accent: #e8ff5a; --line: #24242a; }
+    body {
+      background-color: var(--bg); color: var(--ink);
+      font-family: 'JetBrains Mono', monospace; line-height: 1.75; padding: 24px; min-height: 100vh;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(232,255,90,0.04), transparent 45%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 6px);
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    h1 {
+      font-family: 'Unbounded', sans-serif; text-align: left; color: var(--ink);
+      font-size: 56px; font-weight: 900; letter-spacing: -3px; text-transform: lowercase;
+      margin: 40px 0 4px; line-height: 0.85; border-left: 6px solid var(--accent); padding-left: 18px;
+    }
+    .menu { display: flex; flex-wrap: wrap; gap: 0; margin: 30px 0 50px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .menu a {
+      text-decoration: none; color: var(--dim); font-family: 'Unbounded', sans-serif; font-weight: 700;
+      font-size: 10px; padding: 14px 18px; transition: 0.15s; text-transform: uppercase;
+      letter-spacing: 1.5px; border-right: 1px solid var(--line);
+    }
+    .menu a:last-child { border-right: none; }
+    .menu a:hover { color: var(--ink); background: #16161c; }
+    .menu a.active { color: var(--bg); background: var(--accent); }
+    .content {
+      max-width: 800px; background: var(--card); border: 1px solid var(--line);
+      padding: 36px 32px 32px; font-size: 15px; text-align: left; position: relative; margin-bottom: 40px;
+    }
+    .content::before {
+      content: '§ 05 — ССЫЛКИ'; position: absolute; top: -1px; left: -1px;
+      background: var(--accent); color: var(--bg); font-size: 9px; font-weight: 700; padding: 3px 10px; letter-spacing: 2px;
+    }
+    .source-list { list-style: none; }
+    .source-list li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .source-list li:last-child { border-bottom: none; }
+    .source-list a {
+      color: var(--ink); text-decoration: none; font-family: 'Unbounded', sans-serif;
+      font-weight: 700; font-size: 13px; transition: 0.2s; display: inline-block;
+    }
+    .source-list a:hover { color: var(--accent); transform: translateX(4px); }
+    .source-list .desc { display: block; color: var(--dim); font-size: 11px; margin-top: 4px; }
+    hr { border: 0; height: 1px; background: var(--line); width: 100%; margin: 50px auto; }
+    footer { font-size: 10px; color: var(--dim); padding-bottom: 30px; letter-spacing: 3px; text-transform: uppercase; text-align: left; }
+    @media (max-width: 700px) {
+      h1 { font-size: 36px; letter-spacing: -2px; border-left-width: 4px; padding-left: 12px; }
+      .menu a { font-size: 8px; padding: 10px 12px; }
+      .content { padding: 28px 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>источники</h1>
+
+    <nav class="menu">
+      <a href="index.html">Общая информация</a>
+      <a href="История.html">История</a>
+      <a href="Участники.html">Команда</a>
+      <a href="Дискография.html">Дискография</a>
+      <a href="Источники.html" class="active">Источники</a>
+    </nav>
+
+    <div class="content">
+      <ul class="source-list">
+        <li>
+          <a href="https://ru.ruwiki.ru/wiki/Mzlff" target="_blank">ru.ruwiki.ru — mzlff</a>
+          <span class="desc">Справочная статья</span>
+        </li>
+        <li>
+          <a href="https://the-fence.com" target="_blank">the-fence.com — The Fence</a>
+          <span class="desc">Официальный сайт лейбла</span>
+        </li>
+      </ul>
+    </div>
+
+    <hr>
+    <footer>&copy; Все права защищены.</footer>
+  </div>
+</body>
+</html>

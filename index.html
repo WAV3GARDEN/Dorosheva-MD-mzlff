@@ -1,0 +1,162 @@
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mzlff — Общая информация</title>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #08080a;
+      --card: #101014;
+      --ink: #c9c6bc;
+      --dim: #5f5d57;
+      --accent: #e8ff5a;
+      --line: #24242a;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'JetBrains Mono', monospace;
+      line-height: 1.75;
+      padding: 24px;
+      min-height: 100vh;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(232,255,90,0.04), transparent 45%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 6px);
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+
+    /* Заголовок: как штамп на архивной папке */
+    h1 {
+      font-family: 'Unbounded', sans-serif;
+      text-align: left;
+      color: var(--ink);
+      font-size: 72px;
+      font-weight: 900;
+      letter-spacing: -4px;
+      text-transform: lowercase;
+      margin: 40px 0 4px;
+      line-height: 0.85;
+      border-left: 6px solid var(--accent);
+      padding-left: 18px;
+    }
+    .tagline {
+      text-align: left;
+      color: var(--dim);
+      font-size: 10px;
+      margin-bottom: 44px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      padding-left: 24px;
+    }
+    .tagline b { color: var(--bg); background: var(--accent); padding: 1px 6px; }
+
+    /* Меню: как строки таблицы */
+    .menu {
+      display: flex; flex-wrap: wrap; gap: 0;
+      margin-bottom: 50px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .menu a {
+      text-decoration: none; color: var(--dim);
+      font-family: 'Unbounded', sans-serif; font-weight: 700;
+      font-size: 10px; padding: 14px 18px;
+      transition: 0.15s; text-transform: uppercase; letter-spacing: 1.5px;
+      border-right: 1px solid var(--line);
+    }
+    .menu a:last-child { border-right: none; }
+    .menu a:hover { color: var(--ink); background: #16161c; }
+    .menu a.active { color: var(--bg); background: var(--accent); }
+
+    /* Картинка: как вклейка в дело */
+    .hero-img { margin: 40px 0; position: relative; }
+    .hero-img img {
+      width: 100%; max-width: 800px; display: block;
+      filter: grayscale(100%) contrast(1.3) brightness(0.85);
+      border: 1px solid var(--line);
+      transition: 0.3s;
+    }
+    .hero-img img:hover {
+      filter: grayscale(0%) contrast(1.05) brightness(1);
+      border-color: var(--accent);
+    }
+
+    /* Контент: как раздел документа */
+    .content {
+      max-width: 800px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 36px 32px 32px;
+      font-size: 15px;
+      text-align: left;
+      position: relative;
+      margin-bottom: 40px;
+    }
+    .content::before {
+      content: '§ 01 — ОБЩЕЕ';
+      position: absolute; top: -1px; left: -1px;
+      background: var(--accent); color: var(--bg);
+      font-size: 9px; font-weight: 700; padding: 3px 10px; letter-spacing: 2px;
+    }
+    .content p { margin-bottom: 18px; }
+    .content p:last-child { margin-bottom: 0; }
+    .content p::first-letter { color: var(--accent); font-weight: 700; }
+
+    .wave { display: block; margin: 0 auto; width: 90px; height: 18px; }
+
+    hr { border: 0; height: 1px; background: var(--line); width: 100%; margin: 50px auto; }
+    footer { font-size: 10px; color: var(--dim); padding-bottom: 30px; letter-spacing: 3px; text-transform: uppercase; text-align: left; }
+
+    @media (max-width: 700px) {
+      h1 { font-size: 44px; letter-spacing: -2px; border-left-width: 4px; padding-left: 12px; }
+      .tagline { padding-left: 16px; }
+      .menu a { font-size: 8px; padding: 10px 12px; }
+      .content { padding: 28px 20px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>mzlff</h1>
+    <div class="tagline">илья мазелов <b>//</b> артист <b>//</b> москва</div>
+
+    <nav class="menu">
+      <a href="index.html" class="active">Общая информация</a>
+      <a href="История.html">История</a>
+      <a href="Участники.html">Команда</a>
+      <a href="Дискография.html">Дискография</a>
+      <a href="Источники.html">Источники</a>
+    </nav>
+
+    <div class="hero-img">
+      <img src="1.jpg" alt="mzlff">
+    </div>
+
+    <div class="content">
+      <p>mzlff — сольный проект Ильи Мазелова, выросший из стримерской среды в самостоятельную музыкальную единицу. Ранний этап связан с Twitch и дисс-культурой; поздний — с лирическим рэпом, в котором интернет-интонация соседствует с темой взросления.</p>
+      <p>Проект не привязан к жанровым рамкам: тексты важнее продакшена, а смена звучания от релиза к релизу — часть метода, а не жест. Ниже — краткая справка по основным страницам: история, команда, дискография, источники.</p>
+    </div>
+
+    <div style="text-align:center; margin-bottom: 40px;">
+      <svg class="wave" viewBox="0 0 90 18" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#e8ff5a">
+          <rect x="0" y="7" width="2" height="4"/><rect x="5" y="3" width="2" height="12"/>
+          <rect x="10" y="1" width="2" height="16"/><rect x="15" y="5" width="2" height="8"/>
+          <rect x="20" y="7" width="2" height="4"/><rect x="25" y="2" width="2" height="14"/>
+          <rect x="30" y="6" width="2" height="6"/><rect x="35" y="0" width="2" height="18"/>
+          <rect x="40" y="6" width="2" height="6"/><rect x="45" y="2" width="2" height="14"/>
+          <rect x="50" y="7" width="2" height="4"/><rect x="55" y="5" width="2" height="8"/>
+          <rect x="60" y="1" width="2" height="16"/><rect x="65" y="3" width="2" height="12"/>
+          <rect x="70" y="7" width="2" height="4"/><rect x="75" y="2" width="2" height="14"/>
+          <rect x="80" y="6" width="2" height="6"/><rect x="85" y="4" width="2" height="10"/>
+        </g>
+      </svg>
+    </div>
+
+    <hr>
+    <footer>&copy; Все права защищены.</footer>
+  </div>
+</body>
+</html>
